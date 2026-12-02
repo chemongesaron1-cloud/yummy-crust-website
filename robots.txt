@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yummycrustbakers.com/sitemap.xml
+Sitemap: https://chemongesaron1-cloud.github.io/yummy-crust-website/sitemap.xml
